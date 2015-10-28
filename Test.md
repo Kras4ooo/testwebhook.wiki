@@ -10,13 +10,9 @@ You have to create **POST** query to following url: `/a/Wp/CreateArticle`
 **What parameters**
 You have to send. One parameter, its name is `data` . `data` contains `JSON` with some parameters
 1. **status** - it can be ` publish/draft/pending/private/trash`
-
 2. **type** it can be `post`
-
 3. **title** - Title of post
-
 4. **content** - Content of post
-
 5. **categories** - They have to be separated by commas. Example: `alumni,sap,java...` **In order to add a category, it must exist in Wordpress.**
 
 6. **tags** - They have to be separated by commas. Example: `alumni,sap,java...`
