@@ -14,7 +14,8 @@ You have to send. One parameter, its name is `data` . `data` contains `JSON` wit
 2. **type** it can be `post`
 3. **title** - Title of post
 4. **content** - Content of post
-5. **categories** - They have to be separated by commas. Example: `alumni,sap,java...` **In order to add a category, it must exist in Wordpress.**
+5. **categories** - They have to be separated by commas. 
+Example: `alumni,sap,java...` **In order to add a category, it must exist in Wordpress.**
 6. **tags** - They have to be separated by commas. Example: `alumni,sap,java...`
 
 Example Request:
