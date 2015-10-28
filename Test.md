@@ -9,6 +9,7 @@ You have to create **POST** query to following url: `/a/Wp/CreateArticle`
 
 **What parameters**
 You have to send. One parameter, its name is `data` . `data` contains `JSON` with some parameters
+
 1. **status** - it can be `publish/draft/pending/private/trash`
 
 2. **type** it can be `post`
